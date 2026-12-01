@@ -3,7 +3,7 @@ import SafariApp from "./components/apps/Safari/SafariApp";
 import SettingsApp from "./components/apps/Settings/SettingsApp";
 import TerminalApp from "./components/apps/TerminalApp";
 import NoteApp from "./components/apps/NoteApp";
-import MailApp from "./components/apps/MailApp";
+import MailApp from "./components/apps/Mail/MailApp";
 
 export interface AppConfig {
   id: string;

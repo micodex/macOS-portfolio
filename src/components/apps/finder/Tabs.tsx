@@ -18,7 +18,7 @@ export const AboutTab = () => {
       <ImageSkeleton
         src={profilePic2}
         alt="profile image"
-        className="aspect-square w-28 overflow-hidden rounded-full mb-4"
+        className="aspect-square shadow-amber-500/40 dark:shadow-amber-800/50 shadow-[0_4px_80px_16px] w-28 overflow-hidden rounded-full mb-4"
       />
       <h2 className="text-2xl font-bold mb-2">Milad Gharibi</h2>
       <p className="max-w-md text-muted-foreground mb-4">

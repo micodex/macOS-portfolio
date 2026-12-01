@@ -34,7 +34,7 @@ const NoteApp = () => {
         <span className="text-sm text-muted-foreground">
           Front-End Developer
         </span>
-        <div className="mt-4 flex gap-10">
+        <div className="mt-8 flex gap-14">
           {NOTE_LINKS.map(({ icon: Icon, url }) => (
             <motion.a
               key={url}
@@ -51,13 +51,13 @@ const NoteApp = () => {
       </div>
 
       {/* seperator */}
-      <div className="my-6 border-b-3 border-dotted border-gray-500"></div>
+      <div className="my-6 border-b-2 border-dashed border-gray-500"></div>
 
       <section>
         <h3 className="text-lg font-bold">About me</h3>
         <p className="mt-2">
           I&apos;m a self-taught{" "}
-          <b className="underline underline-offset-1 decoration-wavy decoration-yellow-600">
+          <b className="underline underline-offset-1 decoration-wavy decoration-2 decoration-yellow-600">
             web developer
           </b>{" "}
           passionate about building{" "}
@@ -65,7 +65,7 @@ const NoteApp = () => {
           <br />
           <br />I primarily work with <b>JavaScript, </b> <b>TypeScript, </b>
           <b>React</b>, and <b>Next.js</b>, while expanding my skills in{" "}
-          <b className="underline underline-offset-1 decoration-wavy decoration-purple-500">
+          <b className="underline underline-offset-1 decoration-2 decoration-wavy decoration-purple-500">
             full-stack
           </b>{" "}
           development and backend technologies.

@@ -14,6 +14,7 @@ export interface SideBarItem {
     label: string;
     icon: LucideIcon | IconType;
     color: string;
+    url?: string;
   }[];
 }
 
@@ -29,6 +30,7 @@ const SideBar = ({ list, activeTab, onTabChange }: SideBarProps) => {
           <h3 className="mb-1 pl-3 text-[10px] font-bold tracking-wide uppercase text-muted-foreground">
             {category}
           </h3>
+
           {items.map(({ label, id, icon: Icon, color }) => (
             <button
               key={id}
@@ -37,7 +39,7 @@ const SideBar = ({ list, activeTab, onTabChange }: SideBarProps) => {
               onClick={() => handleTabChange(id)}
               aria-current={activeTab === id ? "page" : undefined}
               className={`
-                    w-full px-3 py-1.5 flex items-center gap-2.5 text-sm rounded-lg cursor-pointer transition-colors
+                    w-full px-3 py-1.5 my-0.5 flex items-center gap-2.5 text-sm rounded-lg cursor-pointer transition-colors
                     ${
                       activeTab === id
                         ? "text-sidebar-accent-foreground bg-sidebar-primary/30 bg-sidebar-accents font-semibold"
