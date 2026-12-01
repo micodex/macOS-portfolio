@@ -22,9 +22,6 @@ const MusicControl = () => {
       handleNext();
     };
 
-    // initial load
-    if (!audio.src && PLAYLIST.length > 0) loadTrack(0);
-
     audio.addEventListener("ended", handleEnded);
 
     return () => {
@@ -33,6 +30,9 @@ const MusicControl = () => {
   }, []);
 
   const togglePlay = () => {
+    // initial load
+    if (!audio.src && PLAYLIST.length > 0) loadTrack(0);
+
     if (audio.paused) {
       audio.play();
       dispatch({ type: "SET_PLAYING", playing: true });
