@@ -36,7 +36,7 @@ export default function MobileLanding() {
         {/* Main content */}
         <section className="mobile-landing__main">
           <div className="mobile-landing__icon">
-            <FaApple size={32} strokeWidth={1.5} />
+            <FaApple size={42} strokeWidth={1.5} />
           </div>
 
           <p className="mobile-landing__eyebrow">
