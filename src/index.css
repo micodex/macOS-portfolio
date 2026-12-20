@@ -167,63 +167,33 @@
 
   /* default background for all the apps */
   .window-backdrop {
-    @apply bg-white/80 dark:bg-black/80 backdrop-blur-2xl;
-  }
-
-  /* main navbar */
-  nav {
-    @apply h-10 flex justify-between items-center bg-background/10 backdrop-blur-lg px-5 select-none
-      text-foreground;
-
-    .logo {
-      @apply text-foreground mb-0.5;
-    }
-    .app-title {
-      @apply font-bold px-3 py-1;
-    }
-    .separator {
-      @apply flex items-center max-sm:w-full max-sm:justify-center;
-
-      &:last-child {
-        @apply max-sm:hidden;
-      }
-    }
-
-    /* navigation list : project - contact - skills ...*/
-    ul.nav-lists {
-      @apply flex items-center max-sm:hidden;
-
-      li {
-        @apply px-3 py-1 hover:bg-foreground/10 rounded-lg transition-colors cursor-pointer;
-      }
-    }
-
-    time {
-      @apply flex gap-2 hover:bg-foreground/10 ml-1 px-2 py-1 rounded-lg;
-    }
-
-    /* taks icons : menu, bluetooth, wifi ... */
-    ul.task-icons {
-      @apply flex gap-1;
-
-      li {
-        @apply px-2 py-1 rounded-lg cursor-pointer;
-      }
-      li:hover {
-        @apply bg-foreground/10;
-      }
-      .opened {
-        @apply bg-foreground/10;
-      }
-    }
+    @apply bg-background/90 backdrop-blur-2xl;
   }
 }
 
-/* animatoin for desktop wallpaper */
-.wallpaper-skeleton {
-  background: linear-gradient(90deg, #e0e3e6, #47484a, #e0e3e6);
-  background-size: 200% 100%;
-  animation: wallpaper-shimmer 4s linear infinite;
+@layer utilities {
+  .animate-fadein {
+    animation: fade-in 170ms ease-out;
+  }
+
+  /* animatoin for desktop wallpaper */
+  .wallpaper-skeleton {
+    background: linear-gradient(90deg, #e0e3e6, #47484a, #e0e3e6);
+    background-size: 200% 100%;
+    animation: wallpaper-shimmer 4s linear infinite;
+  }
+}
+
+/* animation keyframes */
+@keyframes fade-in {
+  from {
+    opacity: 10%;
+    scale: 0.97;
+  }
+  to {
+    scale: 1;
+    opacity: 100%;
+  }
 }
 
 @keyframes wallpaper-shimmer {
