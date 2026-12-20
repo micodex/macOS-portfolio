@@ -52,7 +52,7 @@ export default function Wallpaper({ src }: WallpaperProps) {
         }}
         className={`
           absolute inset-0 h-full w-full object-cover
-          transition-opacity duration-1000 ease-out
+          transition-opacity duration-1000 ease-out object-center
           ${loaded ? "opacity-100" : "opacity-0"}
         `}
       />

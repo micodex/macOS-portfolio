@@ -1,7 +1,7 @@
-export type WallpaperId = "adaptive" | "sequoia1" | "sequoia2" | "mountain";
+// export type WallpaperId = "adaptive" | "sequoia1" | "sequoia2" | "mountain";
 
 export interface WallpaperOption {
-  id: WallpaperId;
+  id: string;
   name: string;
   light: string;
   dark?: string;
@@ -17,22 +17,21 @@ export const wallpapers: WallpaperOption[] = [
     thumbnail: "wallpapers/default-dark-thumbnail.jpg",
   },
   {
-    id: "sequoia1",
-    name: "Sequoia 1",
-    light: "wallpapers/sequoia-1.jpg",
-    thumbnail: "wallpapers/sequoia-1-thumbnail.jpg",
+    id: "ventura-light",
+    name: "Ventura Light",
+    light: "wallpapers/ventura-light.webp",
+    thumbnail: "wallpapers/ventura-light.webp",
   },
-  {
-    id: "sequoia2",
-    name: "Sequoia 2",
-    light: "wallpapers/sequoia-2.jpg",
-    thumbnail: "wallpapers/sequoia-2-thumbnail.jpg",
-  },
-
   {
     id: "mountain",
     name: "Mountain",
     light: "wallpapers/mountain.jpg",
     thumbnail: "wallpapers/mountain-thumbnail.jpg",
+  },
+  {
+    id: "sequoia",
+    name: "Sequoia",
+    light: "wallpapers/sequoia-1.jpg",
+    thumbnail: "wallpapers/sequoia-1-thumbnail.jpg",
   },
 ];

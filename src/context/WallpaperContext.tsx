@@ -7,12 +7,12 @@ import {
 } from "react";
 
 import { useTheme } from "./ThemeContext";
-import { wallpapers, type WallpaperId } from "../data/wallpapers";
+import { wallpapers } from "../data/wallpapers";
 
 interface WallpaperContextValue {
-  selectedWallpaper: WallpaperId;
+  selectedWallpaper: string;
   currentWallpaper: string;
-  setWallpaper: (id: WallpaperId) => void;
+  setWallpaper: (id: string) => void;
 }
 
 const WallpaperContext = createContext<WallpaperContextValue | undefined>(
@@ -22,16 +22,14 @@ const WallpaperContext = createContext<WallpaperContextValue | undefined>(
 export function WallpaperProvider({ children }: { children: ReactNode }) {
   const { isDark } = useTheme();
 
-  const [selectedWallpaper, setSelectedWallpaper] = useState<WallpaperId>(
-    () => {
-      // get saved wallpaper from local storage
-      const saved = localStorage.getItem("wallpaper");
+  const [selectedWallpaper, setSelectedWallpaper] = useState<string>(() => {
+    // get saved wallpaper from local storage
+    const saved = localStorage.getItem("wallpaper");
 
-      return wallpapers.some((wallpaper) => wallpaper.id === saved)
-        ? (saved as WallpaperId)
-        : "adaptive";
-    },
-  );
+    return wallpapers.some((wallpaper) => wallpaper.id === saved)
+      ? (saved as string)
+      : "adaptive";
+  });
 
   useEffect(() => {
     // save selected wallpaper
